@@ -1,7 +1,9 @@
-**/start** - бот сообщит статус подписки и предложит изменить его
+**/start** - welcome post and first commands
 
-**/help** - бот сообщит команды для активации и отмены подписки
+**/help** - list of supported commands
 
-**/subscribe** - активировать подписку
+**/status** - list of current subscriptions
 
-**/unsubscribe** - отменить подписку
+**/subscribe \<filter\>** - subscribe to all messages contains \<filter\> in repository name or in comment messages
+
+**/unsubscribe \<filter\>** - unsubscribe from all messages contains \<filter\> in repository name or in comment messages
